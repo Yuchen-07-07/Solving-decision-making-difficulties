@@ -1,0 +1,21 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+button {
+  margin: 10px;
+}
+
+#result {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+#ncyu {
+  text-align: center;
+  margin-top: 50px;
+}
+#ico {
+  width: 300px;
+}
